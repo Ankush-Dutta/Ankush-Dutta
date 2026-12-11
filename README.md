@@ -127,22 +127,6 @@ currently:
 
 <br/>
 
-## 📈 Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ankush-Dutta/Ankush-Dutta/output/contributions-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ankush-Dutta/Ankush-Dutta/output/contributions-light.svg" />
-    <img src="https://raw.githubusercontent.com/Ankush-Dutta/Ankush-Dutta/output/contributions-dark.svg" alt="Contribution graph animation" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankush-Dutta&layout=compact&hide_border=true&bg_color=1a1c13&title_color=ffb59a&text_color=e4e3d7&langs_count=6" alt="Top languages" />
-</p>
-
-<br/>
-
 <p align="center">
   <sub><i>"All models are wrong, but some are useful." — George Box</i></sub>
 </p>
